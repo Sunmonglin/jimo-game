@@ -17,6 +17,8 @@
 │   ├── copyright.html          # 版权投诉
 │   ├── terms.html              # 用户协议
 │   ├── privacy.html            # 隐私政策
+│   ├── leave.html              # 拒绝入站须知后的提示页
+│   ├── consent.css / consent.js # 首次进入本站时的「免责声明与用户协议」弹窗
 │   └── files/                  # 游戏 zip 压缩包（仅存在于仓库，单文件 ≤ 25 MB）
 ├── .github/workflows/
 │   └── deploy.yml              # 推送到 main 后自动部署到 Cloudflare Pages
@@ -67,3 +69,4 @@
 - 页脚各链接对应 `site/` 下的静态内容页，可直接修改对应 HTML 调整文案；QQ 群号在首页及各页中统一为 `1141597299`。
 - 首页数据条已改为真实统计（10 份直链资源 / 8 款作品 / 69 MB / 1 个 QQ 群）；「水银」暂无文件，弹窗显示「整理中」。
 - 如遇资源失效，请到 `report.html` 或 QQ 群反馈。
+- 入站须知弹窗：`consent.js` 在除 `leave.html` 外的所有页面加载；点击「同意并进入」后写入 `localStorage` 的 `jimo_consent_v1 = "1"`，之后不再弹出（清除浏览器网站数据后会再次提示）；点击「不同意并离开」会跳转到 `leave.html`。所有页面 `<head>` 引入 `/consent.css`、`</body>` 前引入 `/consent.js`，新增页面时照此引入即可。
