@@ -9,7 +9,7 @@
 ├── site/                       # 网站静态文件（Cloudflare Pages 发布目录）
 │   ├── index.html              # 首页（游戏库、直链下载、搜索筛选）
 │   ├── library.html            # 游戏库页面（全部游戏卡片、正作/改版筛选、搜索、直接下载）
-│   ├── covers/                 # 游戏封面图（library.html 使用）
+│   ├── covers/                 # 游戏封面图（首页游戏库卡片 + 游戏库页面共用，1280×800 / 2560×1600 PNG）
 │   ├── 404.html                # 404 页面
 │   ├── download-guide.html     # 下载说明
 │   ├── report.html             # 失效举报
@@ -83,3 +83,23 @@
 - 如遇资源失效，请到 `report.html` 或 QQ 群反馈。
 - 入站须知弹窗：`consent.js` 在除 `leave.html` 外的所有页面加载；点击「同意并进入」后写入 `localStorage` 的 `jimo_consent_v1 = "1"`，之后不再弹出（清除浏览器网站数据后会再次提示）；点击「不同意并离开」会跳转到 `leave.html`。所有页面 `<head>` 引入 `/consent.css`、`</body>` 前引入 `/consent.js`，新增页面时照此引入即可。
 - 游戏库页面（`library.html`）：首页「游戏库」标题、「查看全部游戏 →」、顶部导航与页脚的「游戏库」都会进入 `/library`；页面列出全部 10 款作品（9 款可下载 / 水银整理中），支持「全部 / 正作 / 改版·汉化」筛选与关键词搜索，封面图放在 `site/covers/`。
+
+## 封面图更新方式
+
+- 首页游戏库 8 张卡片、本周主打封面以及游戏库页面（library.html）的 10 张封面，全部引用 `site/covers/*.png`（不再内嵌 base64）。
+- 游戏名与封面文件对应关系：
+
+| 游戏 | 封面文件 |
+| --- | --- |
+| 宝可梦：红宝石 | covers/ruby.png |
+| 宝可梦：蓝宝石 | covers/sapphire.png |
+| 宝可梦：绿宝石 | covers/emerald.png |
+| 宝可梦：火红 | covers/firered.png |
+| 宝可梦：叶绿 | covers/leafgreen.png |
+| 宝可梦：究极绿宝石 5.5（含本周主打） | covers/ultimate-emerald-5.5.png |
+| 宝可梦：究极绿宝石（小智版） | covers/ultimate-emerald-satoshi.png |
+| 宝可梦：漆黑的魅影 | covers/pitchblack.png |
+| 宝可梦：圣灰（汉化版） | covers/sacred-ash.png |
+| 宝可梦：水银 | covers/silver.png |
+
+- 更换封面只需替换同名 PNG 文件并推送；本地处理流程：把桌面「忌魔游戏网-网站文件夹/封面图片」里的游戏同名图片（PNG/JPG/WebP）用最近邻缩放为 1280×800 的 PNG，覆盖 `site/covers/` 中对应文件，再提交部署即可（首页与 /library 同步生效）。
