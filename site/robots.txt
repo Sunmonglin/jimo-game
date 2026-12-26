@@ -3,4 +3,4 @@ Allow: /
 Disallow: /leave
 Disallow: /leave.html
 
-Sitemap: https://jimo-game.pages.dev/sitemap.xml
+Sitemap: https://www.jimogame.cc.cd/sitemap.xml

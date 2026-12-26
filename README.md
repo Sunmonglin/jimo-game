@@ -35,8 +35,9 @@
 
 ## 访问地址
 
-- Cloudflare Pages：https://jimo-game.pages.dev
-- 直链文件：`https://jimo-game.pages.dev/files/<文件名>.zip`
+- 主域名（自定义域名）：https://www.jimogame.cc.cd
+- Cloudflare Pages 默认域名：https://jimo-game.pages.dev（仍可访问，canonical / sitemap 已指向主域名）
+- 直链文件：`https://www.jimogame.cc.cd/files/<文件名>.zip`
 
 ## 已上线文件（site/files/）
 
@@ -139,6 +140,6 @@
 - `site/sitemap.xml`：列出全部 15 个公开页面（干净 URL），提交给搜索引擎即可。
 - 首页已加入 SEO 标题（`忌魔游戏网 · 宝可梦 GBA 游戏库｜改版合集与模拟器直链下载`）、description、keywords、`applicable-device: pc,mobile`、canonical、OG 标签与 JSON-LD（WebSite 结构化数据）；其余页面均有独立 title / description 与 canonical。
 - 提交入口：
-  - 百度搜索资源平台 https://ziyuan.baidu.com → 站点管理 → 添加网站 `https://jimo-game.pages.dev` → 推荐「HTML 标签验证」（把验证 meta 标签发我加到首页）或「文件验证」（把验证文件放到 `site/`）→ 普通收录 → 提交 sitemap `https://jimo-game.pages.dev/sitemap.xml`。
+  - 百度搜索资源平台 https://ziyuan.baidu.com → 站点管理 → 添加网站 `https://www.jimogame.cc.cd` → 推荐「HTML 标签验证」（把验证 meta 标签发我加到首页）或「文件验证」（把验证文件放到 `site/`）→ 普通收录 → 提交 sitemap `https://www.jimogame.cc.cd/sitemap.xml`。
   - Bing Webmaster Tools / Google Search Console 同样添加站点并提交 sitemap。
 - 新站收录需要时间（几天到几周）；`pages.dev` 为公共子域名，百度权重较低，长期建议绑定自己的域名并完成 ICP 备案。
