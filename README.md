@@ -132,3 +132,13 @@
   在百度统计后台 →「事件分析」中，按“事件操作（文件名）”即可查看每个游戏/模拟器压缩包被点击下载的次数；按“事件标签”可区分页面位置（首页下载弹窗 / 首页直链专区 / 游戏库页面 / 直链下载页面）。
 - 统计口径为“下载链接点击次数”，不等于文件完整下载完成数（取消、拦截、多线程下载器重复请求、广告拦截插件等都会带来误差）。
 - 修改统计 ID 或事件逻辑只需改 `site/analytics.js` 一处。
+
+## 搜索引擎收录（SEO）
+
+- `site/robots.txt`：允许抓取全站，屏蔽 `/leave`，并声明 sitemap 地址。
+- `site/sitemap.xml`：列出全部 15 个公开页面（干净 URL），提交给搜索引擎即可。
+- 首页已加入 SEO 标题（`忌魔游戏网 · 宝可梦 GBA 游戏库｜改版合集与模拟器直链下载`）、description、keywords、`applicable-device: pc,mobile`、canonical、OG 标签与 JSON-LD（WebSite 结构化数据）；其余页面均有独立 title / description 与 canonical。
+- 提交入口：
+  - 百度搜索资源平台 https://ziyuan.baidu.com → 站点管理 → 添加网站 `https://jimo-game.pages.dev` → 推荐「HTML 标签验证」（把验证 meta 标签发我加到首页）或「文件验证」（把验证文件放到 `site/`）→ 普通收录 → 提交 sitemap `https://jimo-game.pages.dev/sitemap.xml`。
+  - Bing Webmaster Tools / Google Search Console 同样添加站点并提交 sitemap。
+- 新站收录需要时间（几天到几周）；`pages.dev` 为公共子域名，百度权重较低，长期建议绑定自己的域名并完成 ICP 备案。
