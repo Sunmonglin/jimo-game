@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="忌魔游戏网隐私政策：本站收集哪些信息、Cookie 与托管服务日志说明。">
+<title>隐私政策 · 忌魔游戏网</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23130b21'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='900' text-anchor='middle' fill='%23ffc857' font-family='sans-serif'%3E%E5%BF%8C%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0a0612; --panel:#130b21; --panel2:#180e29; --line:#2b1745; --line2:#3d2260;
+  --purple:#9d4edd; --pink:#ff2e63; --gold:#ffc857; --cream:#f2e6cc; --muted:#8e7fab;
+  --green:#7bd88f; --cyan:#5fd8e6; --mono:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);min-height:100vh;
+  background-image:radial-gradient(rgba(157,78,221,.10) 1px,transparent 1px);background-size:26px 26px;
+  font:14.5px/1.9 "Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.hdr{position:sticky;top:0;z-index:60;background:rgba(9,5,16,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:26px;height:70px;max-width:1100px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--cream)}
+.brand:hover{text-decoration:none}
+.logo{width:38px;height:38px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--pink),var(--purple));
+  color:#fff;font-weight:900;font-size:18px;border:2px solid #000;box-shadow:3px 3px 0 #04020a}
+.brand b{display:block;font-size:16px;line-height:1.25;letter-spacing:.04em}
+.brand small{display:block;font:9px var(--mono);letter-spacing:.22em;color:var(--gold);line-height:1.2}
+.nav{margin-left:auto;display:flex;gap:20px;font-size:13px}
+.nav a{color:#a495c0;text-decoration:none;padding:5px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--cream);border-color:var(--purple);text-decoration:none}
+.wrap{width:100%;max-width:920px;margin:0 auto;padding:30px 24px 56px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12px;color:#7d6d99;margin-bottom:16px}
+.crumb a{color:#a495c0}
+.crumb span:last-child{color:var(--gold)}
+.doc{position:relative;background:linear-gradient(180deg,#170d2a,#120a1f);border:2px solid var(--line2);box-shadow:10px 10px 0 rgba(0,0,0,.45);padding:36px 40px 34px}
+.doc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--pink)}
+.doc-kicker{font:10px/1 var(--mono);letter-spacing:.24em;color:var(--pink);font-weight:900}
+.doc h1{margin:12px 0 6px;font-size:clamp(24px,4.5vw,34px);line-height:1.3;letter-spacing:.02em;text-shadow:3px 3px 0 #05030b}
+.doc-meta{margin:0 0 8px;font:11.5px var(--mono);color:#7d6d99}
+.doc h2{display:flex;align-items:center;gap:10px;margin:30px 0 10px;font-size:18px;letter-spacing:.02em;color:var(--cream)}
+.doc h2::before{content:"";flex:none;width:10px;height:10px;background:var(--gold);box-shadow:10px 0 0 var(--purple),0 10px 0 var(--purple),10px 10px 0 #2b1745;margin-right:12px}
+.doc p{margin:8px 0;color:#c9bbdf}
+.doc ul,.doc ol{margin:8px 0;padding-left:22px;color:#c9bbdf}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--gold)}
+.doc strong{color:var(--cream)}
+.doc code{font:12.5px var(--mono);background:#1d1033;border:1px solid var(--line2);color:var(--gold);padding:1px 6px;border-radius:2px;word-break:break-all}
+.doc a{word-break:break-all}
+.notice{margin:22px 0 6px;padding:13px 16px;border:1px dashed var(--line2);background:#0f0919;color:#a594c2;font-size:12.5px;line-height:1.8}
+.notice b{color:var(--gold)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border:2px solid #000;background:var(--purple);color:#12061f;
+  font:900 13px/1.4 inherit;letter-spacing:.04em;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 #04020a;transition:transform .08s,box-shadow .08s,background .15s}
+.btn:hover{background:#b06cff;text-decoration:none}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #04020a}
+.btn-gold{background:var(--gold);color:#1a0f00}
+.btn-gold:hover{background:#ffd87f}
+.btn-line{background:transparent;color:var(--cream);border-color:var(--line2)}
+.btn-line:hover{background:#1a0f2c;border-color:var(--purple);color:#fff}
+.qq-card{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0;padding:16px 18px;border:2px solid var(--line2);background:#0f0919}
+.qq-card .q{width:44px;height:44px;flex:none;display:grid;place-items:center;background:var(--cyan);color:#0d0818;font:900 18px var(--mono)}
+.qq-card .info{flex:1;min-width:180px}
+.qq-card .info b{display:block;font-size:13px;color:#c9b3ff}
+.qq-card .info span{display:block;font:700 20px/1.4 var(--mono);color:var(--gold);letter-spacing:.06em}
+.foot{border-top:2px solid var(--line);background:#07040e;margin-top:20px}
+.foot-in{max-width:1100px;margin:0 auto;padding:24px;display:flex;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;font-size:12px;color:#6b5c86}
+.foot-nav{display:flex;gap:8px 18px;flex-wrap:wrap}
+.foot-nav a{color:#8e7fab}
+.foot-nav a:hover{color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);z-index:9999;background:var(--panel2);border:2px solid var(--purple);color:var(--cream);
+  font-size:13px;padding:11px 18px;box-shadow:6px 6px 0 rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.22s;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:720px){
+  .hdr-in{height:auto;padding:12px 16px;gap:10px;flex-wrap:wrap}
+  .nav{margin-left:0;gap:14px;flex-wrap:wrap;font-size:12.5px;width:100%}
+  .wrap{padding:20px 14px 40px}
+  .doc{padding:24px 18px 22px}
+  .doc h2{font-size:16.5px}
+  .foot-in{padding:20px 16px}
+}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="./"><span class="logo">忌</span><span><b>忌魔游戏网</b><small>JIMO GAME</small></span></a>
+    <nav class="nav">
+      <a href="./">首页</a>
+      <a href="./#library">游戏库</a>
+      <a href="./#direct">直链下载</a>
+      <a href="download-guide.html">下载说明</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="./">首页</a><span>/</span><span>隐私政策</span></div>
+  <article class="doc">
+    <div class="doc-kicker">JIMO GAME · DOCS</div>
+    <h1>隐私政策</h1>
+    <p class="doc-meta">最后更新：2026-12-26</p>
+    <p>忌魔游戏网（以下简称「本站」）重视您的隐私与个人信息保护。本政策将说明您访问本站时，我们会如何处理相关信息。请在使用本站前阅读并了解。</p>
+
+    <h2>一、我们不会主动收集的信息</h2>
+    <ul>
+      <li>本站为纯静态网站，<strong>没有注册、登录、评论、下单等功能</strong>，不会主动收集您的姓名、手机号、邮箱、身份证号、住址等个人身份信息；</li>
+      <li>本站不投放广告，也不接入用于追踪您跨站行为的第三方统计或广告服务；</li>
+      <li>搜索框中的关键词仅在您的浏览器本地用于筛选页面内容，不会上传到本站服务器。</li>
+    </ul>
+
+    <h2>二、访问日志与基础设施服务商</h2>
+    <p>本站托管于 Cloudflare Pages，代码托管于 GitHub。您访问本站时，Cloudflare 等基础设施服务商可能依据其自身机制自动记录 IP 地址、浏览器类型、访问时间、请求的页面、设备信息等日志，用于安全防护、故障排查与流量统计。本站不单独收集或保存上述日志，服务商的信息处理行为适用其各自的隐私政策：</p>
+    <ul>
+      <li>Cloudflare 隐私政策：<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">https://www.cloudflare.com/privacypolicy/</a></li>
+      <li>GitHub 隐私声明：<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+    </ul>
+
+    <h2>三、Cookie 与本地存储</h2>
+    <p>本站页面本身不写入用于识别、追踪您的 Cookie，也不会将您的搜索记录保存到服务器。您的浏览器可能会按照默认策略缓存静态资源以加快访问速度。如未来因功能需要启用 Cookie 或本地存储，我们会在本政策中更新说明。</p>
+
+    <h2>四、第三方链接与 QQ 群</h2>
+    <p>本站可能包含指向第三方网站或服务的链接（如模拟器官网、GitHub、网盘等），这些网站的信息处理适用其各自的隐私政策。本站的 QQ 交流群由腾讯 QQ 提供，入群及群内交流适用腾讯的相关规则与隐私政策。</p>
+
+    <h2>五、未成年人保护</h2>
+    <p>若您未满 14 周岁，请在监护人的陪同与指导下阅读本政策并使用本站。如监护人发现未成年人未经同意向第三方服务提供了个人信息，可通过下方方式联系我们协助处理。</p>
+
+    <h2>六、政策更新与联系我们</h2>
+    <p>本政策可能根据运营需要或法律法规变化适时更新，更新后在本页面公布即生效。如您对本政策有任何疑问、意见或投诉，请通过 <a href="contact.html">联系我们</a> 页面的 QQ 群（1141597299）与我们沟通。</p>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>© 2026 忌魔游戏网 JIMO GAME · 本站资源均收集于互联网，仅供学习交流，请于 24 小时内删除</span>
+    <nav class="foot-nav">
+      <a href="download-guide.html">下载说明</a>
+      <a href="report.html">失效举报</a>
+      <a href="submit.html">资源投稿</a>
+      <a href="contact.html">联系我们</a>
+      <a href="disclaimer.html">免责声明</a>
+      <a href="copyright.html">版权投诉</a>
+      <a href="terms.html">用户协议</a>
+      <a href="privacy.html">隐私政策</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+  var toast = document.getElementById('toast'), timer = null;
+  function say(msg){
+    toast.textContent = msg; toast.classList.add('on');
+    clearTimeout(timer); timer = setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+  }
+  function copyText(t, label){
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      say(ok ? '已复制' + label + '：' + t : label + '：' + t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(function(){ say('已复制' + label + '：' + t); }, fallback);
+    } else { fallback(); }
+  }
+  var btn = document.getElementById('copyQQ');
+  btn && btn.addEventListener('click', function(){ copyText('1141597299', 'QQ 群号'); });
+})();
+</script>
+</body>
+</html>

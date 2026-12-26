@@ -1,26 +1,54 @@
 # 忌魔游戏网（JIMO GAME）
 
-宝可梦 GBA 经典游戏分享站 —— 静态首页，托管于 GitHub + Cloudflare Pages。
+宝可梦 GBA 经典游戏分享站 —— 静态站点，托管于 GitHub + Cloudflare Pages。
 
 ## 目录结构
 
 ```
 .
-├── site/                    # 网站静态文件（Cloudflare Pages 发布目录）
-│   ├── index.html           # 首页
-│   └── 404.html             # 404 页面
+├── site/                       # 网站静态文件（Cloudflare Pages 发布目录）
+│   ├── index.html              # 首页（游戏库、直链下载、搜索筛选）
+│   ├── 404.html                # 404 页面
+│   ├── download-guide.html     # 下载说明
+│   ├── report.html             # 失效举报
+│   ├── submit.html             # 资源投稿
+│   ├── contact.html            # 联系我们
+│   ├── disclaimer.html         # 免责声明
+│   ├── copyright.html          # 版权投诉
+│   ├── terms.html              # 用户协议
+│   ├── privacy.html            # 隐私政策
+│   └── files/                  # 游戏 zip 压缩包（仅存在于仓库，单文件 ≤ 25 MB）
 ├── .github/workflows/
-│   └── deploy.yml           # 推送到 main 后自动部署到 Cloudflare Pages
+│   └── deploy.yml              # 推送到 main 后自动部署到 Cloudflare Pages
 └── README.md
 ```
 
 ## 访问地址
 
 - Cloudflare Pages：https://jimo-game.pages.dev
+- 直链文件：`https://jimo-game.pages.dev/files/<文件名>.zip`
+
+## 已上线文件（site/files/）
+
+| 原名 | 链接文件名 | 大小 |
+| --- | --- | --- |
+| 叶绿(中文版).zip | leafgreen-cn.zip | 5.33 MB |
+| 火红(中文版).zip | firered-cn.zip | 5.33 MB |
+| 绿宝石(官译版).zip | emerald-cn.zip | 6.80 MB |
+| 红宝石(J版).zip | ruby-jp.zip | 4.92 MB |
+| 蓝宝石(J版).zip | sapphire-jp.zip | 4.91 MB |
+| 究极绿宝石(小智版).zip | ultimate-emerald-satoshi.zip | 9.30 MB |
+| 究极绿宝石5.5.zip | ultimate-emerald-5.5.zip | 10.99 MB |
+| 漆黑的魅影5.0EX+BW-官译.zip | pitchblack-5.0ex-bw.zip | 7.79 MB |
+| 漆黑的魅影5.0EX+DP-官译.zip | pitchblack-5.0ex-dp.zip | 7.79 MB |
+| 圣灰(汉化版).zip | sacred-ash-cn.zip | 5.78 MB |
+
+- 首页「直链下载」专区和游戏弹窗中的「本站直链」均由 JS 数据 `DL_DIRECT` 驱动（位于 `site/index.html` 的 `<script>` 中）。
+- 如需开放网盘通道，在 `DL_LINKS` 中按 `'游戏名': { quark: { url: '真实链接', code: '提取码' } }` 填写即可自动显示。
 
 ## 修改网站内容
 
-1. 直接编辑 `site/index.html`（或在本地替换为新版本）。
+1. 直接编辑 `site/` 下对应文件（或在本地替换为新版本）。
 2. 提交并推送到 `main` 分支。
 3. GitHub Actions 会自动运行 `wrangler pages deploy site` 发布到 Cloudflare Pages；也可以在 Cloudflare 控制台或手动执行 `npx wrangler pages deploy site --project-name=jimo-game` 发布。
 
@@ -35,5 +63,7 @@
 
 ## 备注
 
-- 当前首页中的网盘下载链接与提取码为演示占位数据（`DL_LINKS` 中 `url: '#'`），需要替换为真实链接。
-- 页脚的 ICP 备案号为占位内容，正式上线前请替换为真实备案信息或删除。
+- 搜索框支持实时筛选：输入关键词即时过滤游戏库卡片、直链下载表与资源速递表；回车滚动到结果并提示数量，Esc 清空。
+- 页脚各链接对应 `site/` 下的静态内容页，可直接修改对应 HTML 调整文案；QQ 群号在首页及各页中统一为 `1141597299`。
+- 首页数据条已改为真实统计（10 份直链资源 / 8 款作品 / 69 MB / 1 个 QQ 群）；「水银」暂无文件，弹窗显示「整理中」。
+- 如遇资源失效，请到 `report.html` 或 QQ 群反馈。
