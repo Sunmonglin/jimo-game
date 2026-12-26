@@ -8,6 +8,8 @@
 .
 ├── site/                       # 网站静态文件（Cloudflare Pages 发布目录）
 │   ├── index.html              # 首页（游戏库、直链下载、搜索筛选）
+│   ├── library.html            # 游戏库页面（全部游戏卡片、正作/改版筛选、搜索、直接下载）
+│   ├── covers/                 # 游戏封面图（library.html 使用）
 │   ├── 404.html                # 404 页面
 │   ├── download-guide.html     # 下载说明
 │   ├── report.html             # 失效举报
@@ -80,3 +82,4 @@
 - 首页数据条已改为真实统计（10 份直链资源 / 8 款作品 / 69 MB / 1 个 QQ 群）；「水银」暂无文件，弹窗显示「整理中」。
 - 如遇资源失效，请到 `report.html` 或 QQ 群反馈。
 - 入站须知弹窗：`consent.js` 在除 `leave.html` 外的所有页面加载；点击「同意并进入」后写入 `localStorage` 的 `jimo_consent_v1 = "1"`，之后不再弹出（清除浏览器网站数据后会再次提示）；点击「不同意并离开」会跳转到 `leave.html`。所有页面 `<head>` 引入 `/consent.css`、`</body>` 前引入 `/consent.js`，新增页面时照此引入即可。
+- 游戏库页面（`library.html`）：首页「游戏库」标题、「查看全部游戏 →」、顶部导航与页脚的「游戏库」都会进入 `/library`；页面列出全部 10 款作品（9 款可下载 / 水银整理中），支持「全部 / 正作 / 改版·汉化」筛选与关键词搜索，封面图放在 `site/covers/`。
