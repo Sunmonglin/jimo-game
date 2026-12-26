@@ -27,6 +27,7 @@
 │   ├── leave.html              # 拒绝入站须知后的提示页
 │   ├── consent.css / consent.js # 首次进入本站时的「免责声明与用户协议」弹窗
 │   ├── analytics.js            # 百度统计（访问量 PV/UV + 下载点击事件），所有页面以 defer 引入
+│   ├── menu.js                 # 手机端顶部导航折叠脚本（点击「菜单 ▼」展开 / 收起导航）
 │   └── files/                  # 游戏 zip 压缩包（仅存在于仓库，单文件 ≤ 25 MB）
 ├── .github/workflows/
 │   └── deploy.yml              # 推送到 main 后自动部署到 Cloudflare Pages
@@ -143,3 +144,4 @@
   - 百度搜索资源平台 https://ziyuan.baidu.com → 站点管理 → 添加网站 `https://www.jimogame.cc.cd` → 推荐「HTML 标签验证」（把验证 meta 标签发我加到首页）或「文件验证」（把验证文件放到 `site/`）→ 普通收录 → 提交 sitemap `https://www.jimogame.cc.cd/sitemap.xml`。
   - Bing Webmaster Tools / Google Search Console 同样添加站点并提交 sitemap。
 - 新站收录需要时间（几天到几周）；`pages.dev` 为公共子域名，百度权重较低，长期建议绑定自己的域名并完成 ICP 备案。
+- 手机端导航：游戏库、直链下载、玩家社区、文章页与内容页的顶部导航在 ≤720px 时默认折叠，右上角显示「菜单 ▼」按钮（`#navToggle`，由 `menu.js` 控制 `#siteNav` 的展开 / 收起），展开后为两列链接，点击链接或按 Esc 自动收起；桌面端 (>720px) 导航照常横向显示。
