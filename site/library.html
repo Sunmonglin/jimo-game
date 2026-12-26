@@ -57,7 +57,7 @@ a:hover{text-decoration:underline}
 .lib-cover{position:relative;overflow:hidden;border-bottom:2px solid var(--line);background:#080410}
 .lib-cover img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;image-rendering:pixelated}
 .lib-cover .score{position:absolute;top:8px;right:8px;z-index:2;background:var(--gold);color:#1a0f00;font:900 11px/1 var(--mono);padding:4px 6px}
-.cat-tag{position:absolute;top:8px;left:8px;z-index:2;background:rgba(8,4,16,.85);border:1px solid var(--line2);color:#c9b3ff;font:10px/1 var(--mono);letter-spacing:.1em;padding:4px 6px}
+.cat-tag{flex:none;display:inline-block;vertical-align:middle;background:#150b26;border:1px solid #3d2260;color:#c9b3ff;font:10px/1 var(--mono);letter-spacing:.1em;padding:4px 6px}
 .cat-tag.hack{color:#ffb3c8;border-color:#53203a}
 .cover-ph{width:100%;aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
   background:radial-gradient(circle at 50% 40%,rgba(157,78,221,.38),transparent 62%),repeating-linear-gradient(45deg,#150b26 0 10px,#190d2c 10px 20px)}
@@ -66,7 +66,7 @@ a:hover{text-decoration:underline}
 .cover-ph.green{background:radial-gradient(circle at 50% 40%,rgba(123,216,143,.30),transparent 62%),repeating-linear-gradient(45deg,#0c1a15 0 10px,#0f211a 10px 20px)}
 .cover-ph.green b{color:var(--green)}
 .lib-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.lib-body h2{margin:0;font-size:16px;letter-spacing:.01em;line-height:1.4}
+.lib-body h2{margin:0;font-size:16px;letter-spacing:.01em;line-height:1.4;display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px}
 .lib-meta{margin:0;font-size:11.5px;color:#7d6d99}
 .lib-desc{margin:0;font-size:12.5px;color:#a594c2;line-height:1.75}
 .lib-tags{display:flex;gap:6px;flex-wrap:wrap}
@@ -139,9 +139,9 @@ a:hover{text-decoration:underline}
 
   <div class="lib-grid" id="libGrid">
     <article class="lib-card" data-cat="hack" data-q="宝可梦：究极绿宝石 5.5 改版 究极绿宝石 5.5 gba 宝可梦">
-      <div class="lib-cover"><div class="cover-ph "><b>5.5</b><small>究极绿宝石</small></div><span class="cat-tag hack">改版</span></div>
+      <div class="lib-cover"><div class="cover-ph "><b>5.5</b><small>究极绿宝石</small></div></div>
       <div class="lib-body">
-        <h2>宝可梦：究极绿宝石 5.5</h2>
+        <h2>宝可梦：究极绿宝石 5.5<span class="cat-tag hack">改版</span></h2>
         <p class="lib-meta">角色扮演 · GBA · 改版</p>
         <p class="lib-desc">究极绿宝石改版 5.5 版本，内容量充足，适合喜欢挑战的玩家。</p>
         <div class="lib-files">
@@ -150,9 +150,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="hack" data-q="宝可梦：究极绿宝石（小智版） 改版 究极绿宝石 小智版 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/ultimate-emerald-satoshi.png" alt="宝可梦：究极绿宝石（小智版） 封面" loading="lazy"><span class="score">9.8</span><span class="cat-tag hack">改版</span></div>
+      <div class="lib-cover"><img src="/covers/ultimate-emerald-satoshi.png" alt="宝可梦：究极绿宝石（小智版） 封面" loading="lazy"><span class="score">9.8</span></div>
       <div class="lib-body">
-        <h2>宝可梦：究极绿宝石（小智版）</h2>
+        <h2>宝可梦：究极绿宝石（小智版）<span class="cat-tag hack">改版</span></h2>
         <p class="lib-meta">角色扮演 · 32 MB · 2026</p>
         <p class="lib-desc">以小智为主角的究极绿宝石改版，人气很高，适合喜欢动画剧情的玩家。</p>
         <div class="lib-files">
@@ -161,9 +161,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="hack" data-q="宝可梦：漆黑的魅影 改版 漆黑的魅影 bw dp 官译 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/pitchblack.png" alt="宝可梦：漆黑的魅影 封面" loading="lazy"><span class="score">9.6</span><span class="cat-tag hack">改版</span></div>
+      <div class="lib-cover"><img src="/covers/pitchblack.png" alt="宝可梦：漆黑的魅影 封面" loading="lazy"><span class="score">9.6</span></div>
       <div class="lib-body">
-        <h2>宝可梦：漆黑的魅影</h2>
+        <h2>宝可梦：漆黑的魅影<span class="cat-tag hack">改版</span></h2>
         <p class="lib-meta">角色扮演 · 32 MB · 2026</p>
         <p class="lib-desc">经典 GBA 改版，提供 5.0EX+BW 与 5.0EX+DP 两个官译版本，可任选下载。</p>
         <div class="lib-files">
@@ -173,9 +173,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="official" data-q="宝可梦：红宝石 正作 红宝石 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/ruby.png" alt="宝可梦：红宝石 封面" loading="lazy"><span class="score">9.2</span><span class="cat-tag">正作</span></div>
+      <div class="lib-cover"><img src="/covers/ruby.png" alt="宝可梦：红宝石 封面" loading="lazy"><span class="score">9.2</span></div>
       <div class="lib-body">
-        <h2>宝可梦：红宝石</h2>
+        <h2>宝可梦：红宝石<span class="cat-tag">正作</span></h2>
         <p class="lib-meta">角色扮演 · 16 MB · 2002</p>
         <p class="lib-desc">GBA 第三世代作品，丰缘地区冒险的开端，本站提供 J 版（日文原版）。</p>
         <div class="lib-files">
@@ -184,9 +184,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="official" data-q="宝可梦：蓝宝石 正作 蓝宝石 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/sapphire.png" alt="宝可梦：蓝宝石 封面" loading="lazy"><span class="score">9.1</span><span class="cat-tag">正作</span></div>
+      <div class="lib-cover"><img src="/covers/sapphire.png" alt="宝可梦：蓝宝石 封面" loading="lazy"><span class="score">9.1</span></div>
       <div class="lib-body">
-        <h2>宝可梦：蓝宝石</h2>
+        <h2>宝可梦：蓝宝石<span class="cat-tag">正作</span></h2>
         <p class="lib-meta">角色扮演 · 16 MB · 2002</p>
         <p class="lib-desc">与红宝石对应的版本，收录盖欧卡相关剧情，本站提供 J 版（日文原版）。</p>
         <div class="lib-files">
@@ -195,9 +195,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="official" data-q="宝可梦：绿宝石 正作 绿宝石 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/emerald.png" alt="宝可梦：绿宝石 封面" loading="lazy"><span class="score">9.3</span><span class="cat-tag">正作</span></div>
+      <div class="lib-cover"><img src="/covers/emerald.png" alt="宝可梦：绿宝石 封面" loading="lazy"><span class="score">9.3</span></div>
       <div class="lib-body">
-        <h2>宝可梦：绿宝石</h2>
+        <h2>宝可梦：绿宝石<span class="cat-tag">正作</span></h2>
         <p class="lib-meta">角色扮演 · 16 MB · 2004</p>
         <p class="lib-desc">红蓝宝石的强化版，收录烈空坐与对战开拓区内容，本站提供官译版。</p>
         <div class="lib-files">
@@ -206,9 +206,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="official" data-q="宝可梦：火红 正作 火红 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/firered.png" alt="宝可梦：火红 封面" loading="lazy"><span class="score">9.5</span><span class="cat-tag">正作</span></div>
+      <div class="lib-cover"><img src="/covers/firered.png" alt="宝可梦：火红 封面" loading="lazy"><span class="score">9.5</span></div>
       <div class="lib-body">
-        <h2>宝可梦：火红</h2>
+        <h2>宝可梦：火红<span class="cat-tag">正作</span></h2>
         <p class="lib-meta">角色扮演 · 16 MB · 2004</p>
         <p class="lib-desc">初代红版的重制作品，收录七岛剧情，本站提供中文版。</p>
         <div class="lib-files">
@@ -217,9 +217,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="official" data-q="宝可梦：叶绿 正作 叶绿 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/leafgreen.png" alt="宝可梦：叶绿 封面" loading="lazy"><span class="score">9.4</span><span class="cat-tag">正作</span></div>
+      <div class="lib-cover"><img src="/covers/leafgreen.png" alt="宝可梦：叶绿 封面" loading="lazy"><span class="score">9.4</span></div>
       <div class="lib-body">
-        <h2>宝可梦：叶绿</h2>
+        <h2>宝可梦：叶绿<span class="cat-tag">正作</span></h2>
         <p class="lib-meta">角色扮演 · 16 MB · 2004</p>
         <p class="lib-desc">与火红同期发售的重制作品，本站提供中文版。</p>
         <div class="lib-files">
@@ -228,9 +228,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="hack" data-q="宝可梦：圣灰（汉化版） 改版 圣灰 汉化版 gba 宝可梦">
-      <div class="lib-cover"><div class="cover-ph green"><b>圣灰</b><small>汉化版</small></div><span class="cat-tag hack">改版</span></div>
+      <div class="lib-cover"><div class="cover-ph green"><b>圣灰</b><small>汉化版</small></div></div>
       <div class="lib-body">
-        <h2>宝可梦：圣灰（汉化版）</h2>
+        <h2>宝可梦：圣灰（汉化版）<span class="cat-tag hack">改版</span></h2>
         <p class="lib-meta">角色扮演 · GBA · 改版</p>
         <p class="lib-desc">以动画剧情为主线的改版作品，本站提供汉化版。</p>
         <div class="lib-files">
@@ -239,9 +239,9 @@ a:hover{text-decoration:underline}
       </div>
     </article>
     <article class="lib-card" data-cat="hack" data-q="宝可梦：水银 改版 水银 gba 宝可梦">
-      <div class="lib-cover"><img src="/covers/silver.png" alt="宝可梦：水银 封面" loading="lazy"><span class="score">9.0</span><span class="cat-tag hack">改版</span></div>
+      <div class="lib-cover"><img src="/covers/silver.png" alt="宝可梦：水银 封面" loading="lazy"><span class="score">9.0</span></div>
       <div class="lib-body">
-        <h2>宝可梦：水银</h2>
+        <h2>宝可梦：水银<span class="cat-tag hack">改版</span></h2>
         <p class="lib-meta">角色扮演 · 32 MB · 2026</p>
         <p class="lib-desc">备受关注的改版作品，目前资源仍在整理中，上线后会第一时间开放下载。</p>
         <div class="lib-files">
