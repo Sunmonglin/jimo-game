@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="忌魔游戏网玩家社区：宝可梦 GBA 攻略、评测与资讯，欢迎玩家投稿交流。">
+<title>玩家社区 · 忌魔游戏网</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --bg:#0a0612; --panel:#130b21; --panel2:#180e29; --line:#2b1745; --line2:#3d2260;
+  --purple:#9d4edd; --purple2:#b06cff; --pink:#ff2e63; --gold:#ffc857; --cream:#f2e6cc; --muted:#8e7fab;
+  --green:#7bd88f; --cyan:#5fd8e6; --mono:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--cream);min-height:100vh;
+  background-image:radial-gradient(rgba(157,78,221,.10) 1px,transparent 1px);background-size:26px 26px;
+  font:14.5px/1.9 "Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.hdr{position:sticky;top:0;z-index:60;background:rgba(9,5,16,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:26px;height:70px;max-width:1100px;margin:0 auto;padding:0 24px}
+.brand{flex:none;display:block;line-height:0;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand img{height:46px;width:auto;image-rendering:pixelated;filter:drop-shadow(0 4px 0 rgba(0,0,0,.45))}
+.nav{margin-left:auto;display:flex;gap:20px;font-size:13px}
+.nav a{color:#a495c0;text-decoration:none;padding:5px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--cream);border-color:var(--purple);text-decoration:none}
+.nav a.on{color:var(--cream);border-color:var(--gold)}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:30px 24px 56px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12px;color:#7d6d99;margin-bottom:16px}
+.crumb a{color:#a495c0}
+.crumb span:last-child{color:var(--gold)}
+.page-head{position:relative;margin-bottom:8px}
+.kicker{font:10px/1 var(--mono);letter-spacing:.24em;color:var(--pink);font-weight:900}
+.page-head h1{margin:14px 0 8px;font-size:clamp(26px,5vw,36px);line-height:1.25;letter-spacing:.02em;text-shadow:3px 3px 0 #05030b;display:flex;align-items:center}
+.px{flex:none;width:14px;height:14px;background:var(--gold);display:inline-block;margin-right:26px;
+  box-shadow:14px 0 0 var(--purple),0 14px 0 var(--purple),14px 14px 0 #2b1745}
+.page-sub{margin:0;color:#8e7fab;font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border:2px solid #000;background:var(--purple);color:#12061f;
+  font-family:inherit;font-weight:900;font-size:13px;letter-spacing:.04em;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 #04020a;transition:transform .08s,box-shadow .08s,background .15s}
+.btn:hover{background:var(--purple2);text-decoration:none}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #04020a}
+.btn-gold{background:var(--gold);color:#1a0f00}
+.btn-gold:hover{background:#ffd87f}
+.foot{border-top:2px solid var(--line);background:#07040e;margin-top:20px}
+.foot-in{max-width:1100px;margin:0 auto;padding:24px;display:flex;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;font-size:12px;color:#6b5c86}
+.foot-nav{display:flex;gap:8px 18px;flex-wrap:wrap}
+.foot-nav a{color:#8e7fab}
+.foot-nav a:hover{color:var(--gold)}
+@media (max-width:720px){
+  .hdr-in{height:auto;padding:12px 16px;gap:10px;flex-wrap:wrap}
+  .brand img{height:36px}
+  .nav{margin-left:0;gap:14px;flex-wrap:wrap;font-size:12.5px;width:100%}
+  .wrap{padding:20px 14px 40px}
+  .foot-in{padding:20px 16px}
+}
+
+.posts{display:flex;flex-direction:column;gap:22px;margin-top:22px}
+.post{position:relative;background:linear-gradient(180deg,#170d2a,#120a1f);border:2px solid var(--line2);box-shadow:8px 8px 0 rgba(0,0,0,.4);overflow:hidden;scroll-margin-top:92px}
+.post::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--pink);z-index:2}
+.post-thumb{position:relative;border-bottom:2px solid var(--line);background:#080410}
+.post-thumb img{display:block;width:100%;aspect-ratio:16/6;object-fit:cover;image-rendering:pixelated}
+.post-tag{position:absolute;left:12px;top:12px;z-index:2;font-size:10px;font-weight:900;letter-spacing:.12em;padding:4px 8px;background:var(--green);color:#08130b}
+.post-tag.purple{background:var(--purple);color:#12061f}
+.post-tag.gold{background:var(--gold);color:#1a0f00}
+.post-body{padding:20px 26px 24px}
+.post-body h2{margin:0 0 8px;font-size:clamp(19px,3.2vw,24px);line-height:1.45;letter-spacing:.01em;text-shadow:2px 2px 0 #05030b}
+.post-meta{display:flex;gap:6px 14px;flex-wrap:wrap;font:11px var(--mono);color:#7d6d99;margin-bottom:12px}
+.post-body p{margin:9px 0;color:#c9bbdf;font-size:13.5px;line-height:1.95}
+.post-body p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.callout{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;margin-top:24px;padding:20px 22px;border:2px solid var(--line2);background:#0f0919}
+.callout b{display:block;font-size:15px;color:var(--cream)}
+.callout p{margin:4px 0 0;font-size:12.5px;color:#8e7fab;line-height:1.8}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);z-index:9999;background:var(--panel2);border:2px solid var(--purple);color:var(--cream);font-size:13px;padding:11px 18px;box-shadow:6px 6px 0 rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.22s;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:720px){
+  .post-thumb img{aspect-ratio:16/8}
+  .post-body{padding:16px 16px 18px}
+  .callout{padding:16px}
+}
+</style>
+<link rel="stylesheet" href="/consent.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="./"><img src="/logo.png" alt="忌魔游戏网 JIMO GAME"></a>
+    <nav class="nav">
+      <a href="./">首页</a>
+      <a href="library.html">游戏库</a>
+      <a href="direct.html">直链下载</a>
+      <a href="./#emulator">模拟器</a>
+      <a href="community.html" class="on">社区</a>
+      <a href="download-guide.html">下载说明</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="./">首页</a><span>/</span><span>玩家社区</span></div>
+
+  <section class="page-head">
+    <div class="kicker">COMMUNITY · 玩家社区</div>
+    <h1><i class="px"></i>玩家社区</h1>
+    <p class="page-sub">攻略 · 评测 · 资讯，全部来自站长与玩家投稿 · QQ 群 1141597299</p>
+  </section>
+
+  <div class="posts">
+    <article class="post" id="guide">
+      <div class="post-thumb"><img src="/covers/community-guide.png" alt="攻略配图" loading="lazy"><span class="post-tag ">攻略</span></div>
+      <div class="post-body">
+        <h2>《究极绿宝石》全道馆通关路线图解</h2>
+        <div class="post-meta"><span>2026-12-03</span><span>1.8 万阅读</span><span>142 评论</span></div>
+        <p>丰缘地区的道馆挑战是《究极绿宝石》前期最重要的成长节点。八个道馆依次对应岩石、格斗、电、火、一般、飞行、超能、水属性，建议按照「岩石 → 格斗 → 电 → 火 → 一般 → 飞行 → 超能 → 水」的顺序推进，每拿到一个徽章就回头清理沿路的支线与可捕捉宝可梦。</p>
+        <p>阵容搭配方面，前期用一只克制当前道馆属性的主力输出就能顺利过关，不必刻意练级；中期开始注意补齐水系、电系、冰系技能，方便应对后面的道馆与四天王。每场道馆战前记得补满回复药、解除异常状态的药品和 PP 回复道具。</p>
+        <p>四天王与冠军之路建议全队等级保持在 55 级以上，并准备一只学会「冲浪」「怪力」「碎岩」等秘传机的工具宠。每个馆主的推荐阵容与配招欢迎在 QQ 群 1141597299 与大家交流讨论。</p>
+      </div>
+    </article>
+    <article class="post" id="review">
+      <div class="post-thumb"><img src="/covers/community-review.png" alt="评测配图" loading="lazy"><span class="post-tag purple">评测</span></div>
+      <div class="post-body">
+        <h2>剧情与系统的平衡：评《漆黑的魅影》</h2>
+        <div class="post-meta"><span>2026-12-01</span><span>2.4 万阅读</span><span>267 评论</span></div>
+        <p>作为 GBA 改版里知名度最高的作品之一，《漆黑的魅影》最让人惊喜的是它对剧情节奏的重新打磨：主线不再只是简单的「收集徽章—挑战联盟」，而是加入了更完整的角色动机与反转，让人愿意一路追着剧情玩下去。</p>
+        <p>系统方面，全国图鉴、昼夜变化、更多可捕捉的宝可梦以及丰富的支线，让探索感明显强于原版；5.0EX 版本还提供了 BW 与 DP 两条官译线路，新手可以按自己熟悉的宝可梦登场作品来选择。</p>
+        <p>如果你喜欢剧情向的改版，或者想找一款能玩上几十小时的 GBA 宝可梦作品，它值得一试。本站游戏库已收录 5.0EX+BW 与 5.0EX+DP 两个官译版本，可直接前往 <a href="library.html">游戏库</a> 或 <a href="direct.html">直链下载</a> 获取。</p>
+      </div>
+    </article>
+    <article class="post" id="news">
+      <div class="post-thumb"><img src="/covers/community-news.png" alt="资讯配图" loading="lazy"><span class="post-tag gold">资讯</span></div>
+      <div class="post-body">
+        <h2>十二月资源更新：宝可梦 GBA 合集上线</h2>
+        <div class="post-meta"><span>2026-12-01</span><span>0.9 万阅读</span><span>38 评论</span></div>
+        <p>本期站点完成了一次较大的资源更新：红宝石、蓝宝石、绿宝石、火红、叶绿五款正作，以及究极绿宝石 5.5、究极绿宝石（小智版）、漆黑的魅影、圣灰（汉化版）、水银等改版作品已整理上线，共 10 份游戏直链。</p>
+        <p>所有 zip 压缩包均已完成大小与完整性校验，可在 <a href="direct.html">直链下载</a> 专区或 <a href="library.html">游戏库</a> 页面直接点击下载。同时上线的还有 mGBA、VBA-M、My Boy!、GBA.emu 四款模拟器，PC 端与安卓端都可以直接使用。</p>
+        <p>后续我们会继续补充更多改版与汉化资源，并逐步开放网盘通道。如果你有好的资源想分享，欢迎通过 <a href="submit.html">资源投稿</a> 页面联系我们。</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="callout">
+    <div>
+      <b>欢迎投稿攻略 / 评测 / 资讯</b>
+      <p>加入 QQ 交流群 1141597299 联系站长或管理员，投稿要求见 <a href="submit.html">资源投稿</a> 页；也可以先到 <a href="contact.html">联系我们</a> 了解其他反馈渠道。</p>
+    </div>
+    <button type="button" class="btn btn-gold" id="copyQQ">复制 QQ 群号</button>
+  </div>
+  <div class="toast" id="toast"></div>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <span>© 2026 忌魔游戏网 JIMO GAME · 本站资源均收集于互联网，仅供学习交流，请于 24 小时内删除</span>
+    <nav class="foot-nav">
+      <a href="direct.html">直链下载</a>
+      <a href="download-guide.html">下载说明</a>
+      <a href="report.html">失效举报</a>
+      <a href="submit.html">资源投稿</a>
+      <a href="contact.html">联系我们</a>
+      <a href="disclaimer.html">免责声明</a>
+      <a href="copyright.html">版权投诉</a>
+      <a href="terms.html">用户协议</a>
+      <a href="privacy.html">隐私政策</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function(){
+  var toast = document.getElementById('toast'), timer = null;
+  function say(msg){
+    toast.textContent = msg; toast.classList.add('on');
+    clearTimeout(timer); timer = setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+  }
+  function copyText(t, label){
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      say(ok ? '已复制' + label + '：' + t : label + '：' + t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(function(){ say('已复制' + label + '：' + t); }, fallback);
+    } else { fallback(); }
+  }
+  var btn = document.getElementById('copyQQ');
+  btn && btn.addEventListener('click', function(){ copyText('1141597299', 'QQ 群号'); });
+})();
+</script>
+
+<script src="/consent.js" defer></script>
+</body>
+</html>

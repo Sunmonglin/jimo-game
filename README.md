@@ -9,6 +9,8 @@
 ├── site/                       # 网站静态文件（Cloudflare Pages 发布目录）
 │   ├── index.html              # 首页（游戏库、直链下载、搜索筛选）
 │   ├── library.html            # 游戏库页面（全部游戏卡片、正作/改版筛选、搜索、直接下载）
+│   ├── direct.html             # 直链下载页面（游戏资源 10 + 模拟器 4，分类筛选与搜索）
+│   ├── community.html          # 玩家社区页面（攻略 / 评测 / 资讯三篇文章 + 投稿入口）
 │   ├── covers/                 # 游戏封面图（首页游戏库卡片 + 游戏库页面共用，1280×800 / 2560×1600 PNG）
 │   ├── 404.html                # 404 页面
 │   ├── download-guide.html     # 下载说明
@@ -103,3 +105,6 @@
 | 宝可梦：水银 | covers/silver.png |
 
 - 更换封面只需替换同名 PNG 文件并推送；本地处理流程：把桌面「忌魔游戏网-网站文件夹/封面图片」里的游戏同名图片（PNG/JPG/WebP）用最近邻缩放为 1280×800 的 PNG，覆盖 `site/covers/` 中对应文件，再提交部署即可（首页与 /library 同步生效）。
+- 直链下载页面（`direct.html`）：首页「直链下载」标题、「查看全部直链 →」及导航/页脚的「直链下载」都会进入 `/direct`；列出 14 个 zip（游戏 10 + 模拟器 4），支持「全部 / 游戏资源 / 模拟器」筛选与关键词搜索。
+- 玩家社区页面（`community.html`）：首页「玩家社区」标题、「进入社区 →」、导航/页脚的「社区」进入 `/community`；展示攻略、评测、资讯三篇文章（锚点 `#guide` / `#review` / `#news`），首页社区卡片可直接跳到对应文章；页面底部有复制 QQ 群号按钮与投稿入口。
+- `site/covers/community-guide.png`、`community-review.png`、`community-news.png` 为社区文章配图（480×270）。

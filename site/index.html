@@ -310,7 +310,6 @@ img{max-width:100%}
 .direct-panel .btn-dl{white-space:nowrap;padding:7px 14px;font-size:12px}
 .direct-note{padding:11px 18px;border-top:1px dashed #221136;font-size:11.5px;color:#6b5c86;line-height:1.7}
 .search-empty{padding:26px 18px;text-align:center;border:1px dashed var(--line2);background:#0f0919;color:#a594c2;font-size:13px;line-height:1.9;margin-top:6px}
-.comm-card{cursor:default}
 @media (max-width:520px){
   .dl-mask{padding:12px}
   .dl-modal{padding:22px 16px 16px}
@@ -418,9 +417,9 @@ img{max-width:100%}
     <nav class="nav">
       <a href="#top" class="on">首页</a>
       <a href="library.html">游戏库</a>
-      <a href="#direct">直链下载</a>
+      <a href="direct.html">直链下载</a>
       <a href="#emulator">模拟器</a>
-      <a href="#community">社区</a>
+      <a href="community.html">社区</a>
       <a href="#about">关于</a>
     </nav>
     <div class="hdr-right">
@@ -585,10 +584,10 @@ img{max-width:100%}
 <section class="sec wrap" id="direct" style="padding-top:0">
   <div class="sec-head">
     <div>
-      <h2><i class="px"></i>直链下载</h2>
+      <h2><a class="title-link" href="direct.html" title="进入直链下载页面"><i class="px"></i>直链下载</a></h2>
       <p class="sec-sub">本站直链 · 免登录 · 即点即下 · 共 10 份资源（均为 zip 压缩包，解压后得到 .gba 游戏文件）</p>
     </div>
-    <a class="more" href="#library">返回游戏库 →</a>
+    <a class="more" href="direct.html">查看全部直链 →</a>
   </div>
   <div class="panel direct-panel" style="margin-top:20px">
     <div class="panel-head">
@@ -723,36 +722,36 @@ img{max-width:100%}
 <section class="sec wrap" id="community">
   <div class="sec-head">
     <div>
-      <h2><i class="px"></i>玩家社区</h2>
+      <h2><a class="title-link" href="community.html" title="进入玩家社区页面"><i class="px"></i>玩家社区</a></h2>
       <p class="sec-sub">攻略 · 评测 · 资讯，全部来自站长与玩家投稿 · QQ 群 1141597299</p>
     </div>
-    <a class="more" href="contact.html">进入社区 →</a>
+    <a class="more" href="community.html">进入社区 →</a>
   </div>
   <div class="comm" style="margin-top:26px">
-    <article class="comm-card">
+    <a class="comm-card" href="community.html#guide">
       <div class="thumb"><img src="data:image/png;base64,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" alt=""><span class="comm-tag">攻略</span></div>
       <div class="comm-body">
         <h4>《究极绿宝石》全道馆通关路线图解</h4>
         <p>丰缘八大馆主、四天王与冠军之路，附每场对战推荐阵容与配招，新手也能照着打。</p>
         <div class="comm-meta"><span>2026-12-03</span><span>1.8 万阅读</span><span>142 评论</span></div>
       </div>
-    </article>
-    <article class="comm-card">
+    </a>
+    <a class="comm-card" href="community.html#review">
       <div class="thumb"><img src="data:image/png;base64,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" alt=""><span class="comm-tag purple">评测</span></div>
       <div class="comm-body">
         <h4>剧情与系统的平衡：评《漆黑的魅影》</h4>
         <p>作为 GBA 改版的里程碑，它用全新的剧情与完整的全国图鉴，把掌机冒险推到了新高度。</p>
         <div class="comm-meta"><span>2026-12-01</span><span>2.4 万阅读</span><span>267 评论</span></div>
       </div>
-    </article>
-    <article class="comm-card">
+    </a>
+    <a class="comm-card" href="community.html#news">
       <div class="thumb"><img src="data:image/png;base64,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" alt=""><span class="comm-tag gold">资讯</span></div>
       <div class="comm-body">
         <h4>十二月资源更新：宝可梦 GBA 合集上线</h4>
         <p>本期上线红/蓝/绿宝石、火红/叶绿、究极绿宝石与水银等作品，全部资源完成 MD5 校验。</p>
         <div class="comm-meta"><span>2026-12-01</span><span>0.9 万阅读</span><span>38 评论</span></div>
       </div>
-    </article>
+    </a>
   </div>
 </section>
 
@@ -769,9 +768,9 @@ img{max-width:100%}
     <div>
       <h4>站点</h4>
       <a href="library.html">游戏库</a>
-      <a href="#direct">直链下载</a>
+      <a href="direct.html">直链下载</a>
       <a href="#emulator">模拟器下载</a>
-      <a href="#community">玩家社区</a>
+      <a href="community.html">玩家社区</a>
     </div>
     <div>
       <h4>支持</h4>
