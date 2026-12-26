@@ -26,6 +26,7 @@
 │   ├── privacy.html            # 隐私政策
 │   ├── leave.html              # 拒绝入站须知后的提示页
 │   ├── consent.css / consent.js # 首次进入本站时的「免责声明与用户协议」弹窗
+│   ├── analytics.js            # 百度统计（访问量 PV/UV + 下载点击事件），所有页面以 defer 引入
 │   └── files/                  # 游戏 zip 压缩包（仅存在于仓库，单文件 ≤ 25 MB）
 ├── .github/workflows/
 │   └── deploy.yml              # 推送到 main 后自动部署到 Cloudflare Pages
@@ -122,3 +123,12 @@
 - 直链下载页面（`direct.html`）：首页「直链下载」标题、「查看全部直链 →」及导航/页脚的「直链下载」都会进入 `/direct`；列出 20 个 zip（游戏 16 + 模拟器 4），支持「全部 / 游戏资源 / 模拟器」筛选与关键词搜索。
 - 玩家社区页面（`community.html`）：首页「玩家社区」标题、「进入社区 →」、导航/页脚的「社区」进入 `/community`；展示攻略、评测、资讯三篇文章的预览卡片，整张卡片（封面 / 标题 / 阅读全文）都可点击进入对应文章页 `article-guide.html` / `article-review.html` / `article-news.html`（同时保留 `#guide` / `#review` / `#news` 锚点）；首页社区卡片直接链接到对应文章页；文章页包含完整正文、配图、上一篇 / 下一篇与返回社区按钮；社区页底部有复制 QQ 群号按钮与投稿入口。
 - `site/covers/community-guide.png`、`community-review.png`、`community-news.png` 为社区文章配图（480×270）。
+
+## 访问量与下载统计（百度统计）
+
+- 所有页面在 `</body>` 前引入 `/analytics.js`（`defer`），百度统计 ID：`b74a1772548123b8c4382fb33b28e38b`，后台：https://tongji.baidu.com
+- **访问量**：百度统计后台「数据视图 / 概览」查看 PV、UV、来源、热门页面、访客地区与设备。
+- **下载点击量**：`analytics.js` 监听所有指向 `/files/*.zip` 的链接点击（首页游戏库弹窗、首页直链专区、游戏库页面、直链下载页面），上报事件 `_trackEvent("下载", 文件名, 页面位置)`。
+  在百度统计后台 →「事件分析」中，按“事件操作（文件名）”即可查看每个游戏/模拟器压缩包被点击下载的次数；按“事件标签”可区分页面位置（首页下载弹窗 / 首页直链专区 / 游戏库页面 / 直链下载页面）。
+- 统计口径为“下载链接点击次数”，不等于文件完整下载完成数（取消、拦截、多线程下载器重复请求、广告拦截插件等都会带来误差）。
+- 修改统计 ID 或事件逻辑只需改 `site/analytics.js` 一处。
