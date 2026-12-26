@@ -294,7 +294,15 @@ img{max-width:100%}
 .dl-empty{padding:20px 14px;text-align:center;color:#a594c2;font-size:13px;line-height:1.9;border:1px dashed var(--line2);background:#0f0919}
 .dl-empty b{color:var(--gold)}
 .dl-empty a{color:var(--gold)}
-.direct-panel .tbl{min-width:660px}
+.direct-panel .tbl{min-width:0}
+.direct-panel .tbl .nm{display:block}
+.direct-panel .tbl .ver{word-break:break-all}
+.direct-panel .col-plat,.direct-panel .col-share{white-space:nowrap}
+@media (max-width:720px){
+  .direct-panel .col-plat,.direct-panel .col-share{display:none}
+  .direct-panel .tbl th,.direct-panel .tbl td{padding:10px 8px}
+  .direct-panel .btn-dl{padding:6px 10px;font-size:11.5px}
+}
 .direct-panel .btn-dl{white-space:nowrap;padding:7px 14px;font-size:12px}
 .direct-note{padding:11px 18px;border-top:1px dashed #221136;font-size:11.5px;color:#6b5c86;line-height:1.7}
 @media (max-width:520px){
@@ -583,67 +591,67 @@ img{max-width:100%}
     <div class="tbl-scroll">
       <table class="tbl">
         <thead>
-          <tr><th>资源名称</th><th>平台</th><th>压缩包大小</th><th>分享方式</th><th>下载</th></tr>
+          <tr><th>资源名称</th><th class="col-plat">平台</th><th>压缩包大小</th><th class="col-share">分享方式</th><th>下载</th></tr>
         </thead>
         <tbody>
           <tr>
             <td><span class="nm">宝可梦：究极绿宝石 5.5</span><span class="ver">ultimate-emerald-5.5.zip</span></td>
-            <td>GBA</td><td>10.99 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>10.99 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/ultimate-emerald-5.5.zip" download="ultimate-emerald-5.5.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：究极绿宝石（小智版）</span><span class="ver">ultimate-emerald-satoshi.zip</span></td>
-            <td>GBA</td><td>9.30 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>9.30 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/ultimate-emerald-satoshi.zip" download="ultimate-emerald-satoshi.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：漆黑的魅影 5.0EX+BW（官译）</span><span class="ver">pitchblack-5.0ex-bw.zip</span></td>
-            <td>GBA</td><td>7.79 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>7.79 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/pitchblack-5.0ex-bw.zip" download="pitchblack-5.0ex-bw.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：漆黑的魅影 5.0EX+DP（官译）</span><span class="ver">pitchblack-5.0ex-dp.zip</span></td>
-            <td>GBA</td><td>7.79 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>7.79 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/pitchblack-5.0ex-dp.zip" download="pitchblack-5.0ex-dp.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：绿宝石（官译版）</span><span class="ver">emerald-cn.zip</span></td>
-            <td>GBA</td><td>6.80 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>6.80 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/emerald-cn.zip" download="emerald-cn.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：火红（中文版）</span><span class="ver">firered-cn.zip</span></td>
-            <td>GBA</td><td>5.33 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>5.33 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/firered-cn.zip" download="firered-cn.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：叶绿（中文版）</span><span class="ver">leafgreen-cn.zip</span></td>
-            <td>GBA</td><td>5.33 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>5.33 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/leafgreen-cn.zip" download="leafgreen-cn.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：红宝石（J版）</span><span class="ver">ruby-jp.zip</span></td>
-            <td>GBA</td><td>4.92 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>4.92 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/ruby-jp.zip" download="ruby-jp.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：蓝宝石（J版）</span><span class="ver">sapphire-jp.zip</span></td>
-            <td>GBA</td><td>4.91 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>4.91 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/sapphire-jp.zip" download="sapphire-jp.zip">下载 ↓</a></td>
           </tr>
           <tr>
             <td><span class="nm">宝可梦：圣灰（汉化版）</span><span class="ver">sacred-ash-cn.zip</span></td>
-            <td>GBA</td><td>5.78 MB</td>
-            <td><div class="share"><span class="s a">本站直链</span></div></td>
+            <td class="col-plat">GBA</td><td>5.78 MB</td>
+            <td class="col-share"><div class="share"><span class="s a">本站直链</span></div></td>
             <td><a class="btn btn-gold btn-dl" href="/files/sacred-ash-cn.zip" download="sacred-ash-cn.zip">下载 ↓</a></td>
           </tr>
         </tbody>
