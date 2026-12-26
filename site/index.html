@@ -129,14 +129,15 @@ img{max-width:100%}
 /* ============ 通用区块 ============ */
 .sec{padding-top:72px;padding-bottom:72px}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:6px}
-.sec-head h2{display:flex;align-items:center;gap:12px;margin:0;font-size:27px;letter-spacing:.02em}
-.sec-head h2 a.title-link{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;cursor:pointer;transition:color .15s}
+.sec-head h2{display:flex;align-items:center;gap:14px;margin:0;font-size:27px;letter-spacing:.02em}
+.sec-head h2 a.title-link{display:inline-flex;align-items:center;gap:14px;color:inherit;text-decoration:none;cursor:pointer;transition:color .15s}
 .sec-head h2 a.title-link:hover{color:var(--gold)}
 .sec-head h2 a.title-link::after{content:"→";font:700 14px var(--mono);color:var(--gold);margin-left:4px;transition:transform .15s}
 .sec-head h2 a.title-link:hover::after{transform:translateX(4px)}
-.px{width:14px;height:14px;background:var(--gold);display:inline-block;
+.px{position:relative;width:28px;height:28px;flex:none;display:inline-block}
+.px::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;background:var(--gold);
   box-shadow:14px 0 0 var(--purple),0 14px 0 var(--purple),14px 14px 0 #2b1745}
-.sec-sub{margin:8px 0 0 26px;color:#7d6d99;font-size:12.5px}
+.sec-sub{margin:8px 0 0 42px;color:#7d6d99;font-size:12.5px}
 .more{color:var(--gold);text-decoration:none;font-size:12.5px;letter-spacing:.05em;white-space:nowrap}
 .more:hover{text-decoration:underline}
 
@@ -375,7 +376,11 @@ img{max-width:100%}
   .stat small{display:block;margin:4px 0 0}
   .sec{padding-top:44px;padding-bottom:44px}
   .sec-head{flex-direction:column;align-items:flex-start;gap:10px}
-  .sec-head h2{font-size:22px}
+  .sec-head h2{font-size:22px;gap:12px}
+  .sec-head h2 a.title-link{gap:12px}
+  .px{width:22px;height:22px}
+  .px::before{width:11px;height:11px;box-shadow:11px 0 0 var(--purple),0 11px 0 var(--purple),11px 11px 0 #2b1745}
+  .sec-sub{margin-left:34px}
   .feat-body{padding:22px 18px 20px;gap:12px}
   .feat-body h3{font-size:22px}
   .feat-body p{font-size:13px;line-height:1.8}

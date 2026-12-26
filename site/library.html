@@ -36,8 +36,9 @@ a:hover{text-decoration:underline}
 .crumb span:last-child{color:var(--gold)}
 .lib-head{position:relative;margin-bottom:8px}
 .lib-kicker{font:10px/1 var(--mono);letter-spacing:.24em;color:var(--pink);font-weight:900}
-.lib-head h1{margin:14px 0 8px;font-size:clamp(26px,5vw,36px);line-height:1.25;letter-spacing:.02em;text-shadow:3px 3px 0 #05030b;display:flex;align-items:center}
-.px{flex:none;width:14px;height:14px;background:var(--gold);display:inline-block;margin-right:26px;
+.lib-head h1{margin:14px 0 8px;font-size:clamp(26px,5vw,36px);line-height:1.25;letter-spacing:.02em;text-shadow:3px 3px 0 #05030b;display:flex;align-items:center;gap:12px}
+.px{position:relative;flex:none;width:28px;height:28px;display:inline-block}
+.px::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;background:var(--gold);
   box-shadow:14px 0 0 var(--purple),0 14px 0 var(--purple),14px 14px 0 #2b1745}
 .lib-sub{margin:0;color:#8e7fab;font-size:13px}
 .lib-tools{display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap;margin:22px 0 22px}
@@ -91,6 +92,8 @@ a:hover{text-decoration:underline}
 .foot-nav a{color:#8e7fab}
 .foot-nav a:hover{color:var(--gold)}
 @media (max-width:720px){
+  .px{width:22px;height:22px}
+  .px::before{width:11px;height:11px;box-shadow:11px 0 0 var(--purple),0 11px 0 var(--purple),11px 11px 0 #2b1745}
   .hdr-in{height:auto;padding:12px 16px;gap:10px;flex-wrap:wrap}
   .brand img{height:36px}
   .nav-toggle{display:inline-flex;align-items:center;gap:6px;margin-left:auto;background:#150b26;border:2px solid var(--line2);color:var(--cream);font-family:var(--mono);font-size:12px;line-height:1;letter-spacing:.06em;padding:8px 11px;cursor:pointer;box-shadow:3px 3px 0 #04020a}
