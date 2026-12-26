@@ -45,7 +45,17 @@
 | 漆黑的魅影5.0EX+DP-官译.zip | pitchblack-5.0ex-dp.zip | 7.79 MB |
 | 圣灰(汉化版).zip | sacred-ash-cn.zip | 5.78 MB |
 
-- 首页「直链下载」专区和游戏弹窗中的「本站直链」均由 JS 数据 `DL_DIRECT` 驱动（位于 `site/index.html` 的 `<script>` 中）。
+### 模拟器文件（site/files/）
+
+| 原名 | 链接文件名 | 大小 | 说明 |
+| --- | --- | --- | --- |
+| mGBA模拟器(pc端).zip | mgba-0.11.0-win64.zip | 21.56 MB | mGBA 0.11.0 Windows 64 位，解压后运行 mGBA.exe |
+| VBA-M模拟器(pc端).zip | vba-m-pc.zip | 15.64 MB | Visual Boy Advance-M（Windows），解压后运行 visualboyadvance-m.exe |
+| My Boy!模拟器(安卓端).zip | myboy-android.zip | 1.16 MB | 安卓 APK 安装包 |
+| GBA.emu模拟器(安卓端).zip | gba-emu-android.zip | 3.92 MB | 安卓 APK 安装包 |
+
+- 首页「直链下载」专区、新增的「模拟器下载」专区（`#emulator`）和游戏弹窗中的「本站直链」均为静态 `site/files/` 直链（`DL_DIRECT` 位于 `site/index.html` 的 `<script>` 中）。
+- 模拟器专区：mGBA 0.11.0（Windows 64 位）、VBA-M（Windows）、My Boy!（安卓）、GBA.emu（安卓），共 4 份，单文件均 ≤ 25 MB；顶部导航与页脚的「模拟器」入口可直达。
 - 如需开放网盘通道，在 `DL_LINKS` 中按 `'游戏名': { quark: { url: '真实链接', code: '提取码' } }` 填写即可自动显示。
 
 ## 修改网站内容
@@ -65,7 +75,7 @@
 
 ## 备注
 
-- 搜索框支持实时筛选：输入关键词即时过滤游戏库卡片与直链下载表；回车滚动到结果并提示数量，Esc 清空。
+- 搜索框支持实时筛选：输入关键词即时过滤游戏库卡片、直链下载表与模拟器表；回车滚动到结果并提示数量，Esc 清空。
 - 页脚各链接对应 `site/` 下的静态内容页，可直接修改对应 HTML 调整文案；QQ 群号在首页及各页中统一为 `1141597299`。
 - 首页数据条已改为真实统计（10 份直链资源 / 8 款作品 / 69 MB / 1 个 QQ 群）；「水银」暂无文件，弹窗显示「整理中」。
 - 如遇资源失效，请到 `report.html` 或 QQ 群反馈。

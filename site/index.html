@@ -415,6 +415,7 @@ img{max-width:100%}
       <a href="#top" class="on">首页</a>
       <a href="#library">游戏库</a>
       <a href="#direct">直链下载</a>
+      <a href="#emulator">模拟器</a>
       <a href="#community">社区</a>
       <a href="#about">关于</a>
     </nav>
@@ -663,6 +664,57 @@ img{max-width:100%}
   </div>
 </section>
 
+<!-- 模拟器下载 -->
+<section class="sec wrap" id="emulator" style="padding-top:0">
+  <div class="sec-head">
+    <div>
+      <h2><i class="px"></i>模拟器下载</h2>
+      <p class="sec-sub">PC 端与安卓端 GBA 模拟器 · 解压后即可使用 · 共 4 份（单文件均不超过 25 MB）</p>
+    </div>
+    <a class="more" href="download-guide.html">查看使用说明 →</a>
+  </div>
+  <div class="panel direct-panel" style="margin-top:20px">
+    <div class="panel-head">
+      <h3><i class="dot" style="background:var(--cyan);box-shadow:0 0 12px var(--cyan)"></i>全部模拟器</h3>
+      <span style="font-size:11.5px;color:#8f7fac">点击「下载 ↓」即可保存到本地</span>
+    </div>
+    <div class="tbl-scroll">
+      <table class="tbl">
+        <thead>
+          <tr><th>模拟器</th><th>压缩包大小</th><th class="col-share">说明</th><th>下载</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="nm">mGBA 模拟器（PC 端）</span><span class="ver">mgba-0.11.0-win64.zip</span></td>
+            <td>21.56 MB</td>
+            <td class="col-share">Windows 64 位 · 解压后运行 mGBA.exe</td>
+            <td><a class="btn btn-gold btn-dl" href="/files/mgba-0.11.0-win64.zip" download="mgba-0.11.0-win64.zip">下载 ↓</a></td>
+          </tr>
+          <tr>
+            <td><span class="nm">VBA-M 模拟器（PC 端）</span><span class="ver">vba-m-pc.zip</span></td>
+            <td>15.64 MB</td>
+            <td class="col-share">Windows · 解压后运行 visualboyadvance-m.exe</td>
+            <td><a class="btn btn-gold btn-dl" href="/files/vba-m-pc.zip" download="vba-m-pc.zip">下载 ↓</a></td>
+          </tr>
+          <tr>
+            <td><span class="nm">My Boy! 模拟器（安卓端）</span><span class="ver">myboy-android.zip</span></td>
+            <td>1.16 MB</td>
+            <td class="col-share">Android · 解压得到 .apk 安装包</td>
+            <td><a class="btn btn-gold btn-dl" href="/files/myboy-android.zip" download="myboy-android.zip">下载 ↓</a></td>
+          </tr>
+          <tr>
+            <td><span class="nm">GBA.emu 模拟器（安卓端）</span><span class="ver">gba-emu-android.zip</span></td>
+            <td>3.92 MB</td>
+            <td class="col-share">Android · 解压得到 .apk 安装包</td>
+            <td><a class="btn btn-gold btn-dl" href="/files/gba-emu-android.zip" download="gba-emu-android.zip">下载 ↓</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="direct-note">提示：模拟器均为 zip 压缩包。PC 端解压后直接运行 .exe；安卓端解压得到 .apk 后安装即可（首次安装可能需要在系统设置中允许「安装未知来源应用」）。如遇链接失效，请加 QQ 群 1141597299 反馈。</p>
+  </div>
+</section>
+
 <!-- 社区 -->
 <section class="sec wrap" id="community">
   <div class="sec-head">
@@ -714,6 +766,7 @@ img{max-width:100%}
       <h4>站点</h4>
       <a href="#library">游戏库</a>
       <a href="#direct">直链下载</a>
+      <a href="#emulator">模拟器下载</a>
       <a href="#community">玩家社区</a>
     </div>
     <div>
@@ -895,16 +948,18 @@ img{max-width:100%}
     });
   });
 
-  /* 搜索：实时筛选游戏库卡片与直链下载表 */
+  /* 搜索：实时筛选游戏库卡片、直链下载表与模拟器表 */
   var input = $('.search input');
   var searchEmpty = $('#searchEmpty');
   var directRows = $$('#direct tbody tr');
-  cards.forEach(function(c){ c._q = (c.textContent + ' GBA 模拟器 宝可梦').toLowerCase(); });
+  var emuRows = $$('#emulator tbody tr');
+  cards.forEach(function(c){ c._q = (c.textContent + ' GBA 宝可梦').toLowerCase(); });
   directRows.forEach(function(r){ r._q = r.textContent.toLowerCase(); });
+  emuRows.forEach(function(r){ r._q = r.textContent.toLowerCase(); });
   function runSearch(){
     var raw = input ? input.value.trim() : '';
     var q = raw.toLowerCase();
-    var counts = { card: 0, direct: 0 };
+    var counts = { card: 0, direct: 0, emu: 0 };
     cards.forEach(function(c){
       var ok = !q || c._q.indexOf(q) > -1;
       c.style.display = ok ? '' : 'none';
@@ -915,11 +970,16 @@ img{max-width:100%}
       r.style.display = ok ? '' : 'none';
       if (ok && q){ counts.direct++; }
     });
+    emuRows.forEach(function(r){
+      var ok = !q || r._q.indexOf(q) > -1;
+      r.style.display = ok ? '' : 'none';
+      if (ok && q){ counts.emu++; }
+    });
     if (searchEmpty){
       if (q && counts.card === 0){
-        var other = counts.direct;
+        var other = counts.direct + counts.emu;
         searchEmpty.textContent = other > 0
-          ? '游戏库中没有与「' + raw + '」匹配的游戏，但下方直链下载专区有 ' + other + ' 条相关资源 ↓'
+          ? '游戏库中没有与「' + raw + '」匹配的游戏，但下方直链下载 / 模拟器下载专区有 ' + other + ' 条相关资源 ↓'
           : '没有找到与「' + raw + '」匹配的游戏或资源，换个关键词试试（例如：绿宝石、小智版、火红、圣灰）。';
         searchEmpty.hidden = false;
       } else {
@@ -927,7 +987,7 @@ img{max-width:100%}
         searchEmpty.textContent = '';
       }
     }
-    return { raw: raw, total: counts.card + counts.direct, counts: counts };
+    return { raw: raw, total: counts.card + counts.direct + counts.emu, counts: counts };
   }
   if (input){
     input.setAttribute('autocomplete', 'off');
@@ -940,7 +1000,7 @@ img{max-width:100%}
           say('没有找到与「' + r.raw + '」相关的游戏或资源，换个关键词试试');
         } else {
           say('找到 ' + r.total + ' 个与「' + r.raw + '」相关的结果');
-          var target = r.counts.card > 0 ? $('#library') : (r.counts.direct > 0 ? $('#direct') : null);
+          var target = r.counts.card > 0 ? $('#library') : (r.counts.direct > 0 ? $('#direct') : (r.counts.emu > 0 ? $('#emulator') : null));
           target && target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
       } else if (e.key === 'Escape'){
