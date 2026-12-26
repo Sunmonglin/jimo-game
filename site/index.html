@@ -152,7 +152,7 @@ img{max-width:100%}
 
 /* ============ 游戏卡 ============ */
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{position:relative;background:var(--panel);border:2px solid var(--line);transition:transform .16s,border-color .16s,box-shadow .16s;min-width:0}
+.card{position:relative;background:var(--panel);border:2px solid var(--line);transition:transform .16s,border-color .16s,box-shadow .16s;min-width:0;cursor:pointer}
 .card:hover{transform:translateY(-6px);border-color:var(--purple);box-shadow:8px 8px 0 rgba(157,78,221,.16)}
 .card-cover{position:relative;overflow:hidden;border-bottom:2px solid var(--line);background:#080410}
 .card-cover img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;image-rendering:pixelated;transition:transform .25s}
@@ -395,8 +395,8 @@ img{max-width:100%}
   .card-foot{font-size:10px}
 }
 @media (hover:none){
-  .card-mask{opacity:1;background:none;align-items:flex-end;padding-bottom:10px}
-  .card-mask span{background:rgba(8,4,16,.86);padding:5px 10px;font-size:11px;letter-spacing:.08em}
+  /* 手机 / 触屏设备：不在封面上显示「立即下载」按钮，避免遮挡图片；点击卡片即可打开下载弹窗 */
+  .card-mask{display:none}
   .card:hover{transform:none}
   .card:hover .card-cover img{transform:none}
 }
@@ -517,7 +517,7 @@ img{max-width:100%}
   <div class="sec-head">
     <div>
       <h2><i class="px"></i>游戏库</h2>
-      <p class="sec-sub">关键词实时筛选 · 点击封面「立即下载」· 全部资源可校验</p>
+      <p class="sec-sub">关键词实时筛选 · 点击游戏卡片选择下载 · 全部资源可校验</p>
     </div>
     <a class="more" href="#direct">直链下载专区 →</a>
   </div>
@@ -888,11 +888,9 @@ img{max-width:100%}
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && dlMask.classList.contains('on')) closeDl(); });
   var qqGroup = $('#qqGroup');
   qqGroup && qqGroup.addEventListener('click', function(){ copyText('1141597299', 'QQ 群号'); });
-  $$('.card-mask').forEach(function(m){
-    m.addEventListener('click', function(e){
-      e.preventDefault();
-      var card = m.closest ? m.closest('.card') : null;
-      var h3 = card ? card.querySelector('h3') : null;
+  cards.forEach(function(c){
+    c.addEventListener('click', function(){
+      var h3 = c.querySelector('h3');
       openDl(h3 ? h3.textContent.trim() : '未知资源');
     });
   });
