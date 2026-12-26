@@ -48,6 +48,12 @@
 | 漆黑的魅影5.0EX+BW-官译.zip | pitchblack-5.0ex-bw.zip | 7.79 MB |
 | 漆黑的魅影5.0EX+DP-官译.zip | pitchblack-5.0ex-dp.zip | 7.79 MB |
 | 圣灰(汉化版).zip | sacred-ash-cn.zip | 5.78 MB |
+| 天空之火(汉化版).zip | sky-fire-cn.zip | 18.33 MB |
+| 盖亚(汉化版).zip | gaia-cn.zip | 16.33 MB |
+| 紫光(汉化版).zip | ziguang-cn.zip | 13.28 MB |
+| 解放(汉化版).zip | jiefang-cn.zip | 18.58 MB |
+| 釉色(汉化版).zip | youse-cn.zip | 7.96 MB |
+| 水银(汉化版).zip | silver-cn.zip | 6.10 MB |
 
 ### 模拟器文件（site/files/）
 
@@ -81,14 +87,14 @@
 
 - 搜索框支持实时筛选：输入关键词即时过滤游戏库卡片、直链下载表与模拟器表；回车滚动到结果并提示数量，Esc 清空。
 - 页脚各链接对应 `site/` 下的静态内容页，可直接修改对应 HTML 调整文案；QQ 群号在首页及各页中统一为 `1141597299`。
-- 首页数据条已改为真实统计（10 份直链资源 / 8 款作品 / 69 MB / 1 个 QQ 群）；「水银」暂无文件，弹窗显示「整理中」。
+- 首页数据条已改为真实统计（16 份游戏直链 / 15 款作品 / 150 MB / 4 款模拟器）；「水银」已上线汉化版直链。
 - 如遇资源失效，请到 `report.html` 或 QQ 群反馈。
 - 入站须知弹窗：`consent.js` 在除 `leave.html` 外的所有页面加载；点击「同意并进入」后写入 `localStorage` 的 `jimo_consent_v1 = "1"`，之后不再弹出（清除浏览器网站数据后会再次提示）；点击「不同意并离开」会跳转到 `leave.html`。所有页面 `<head>` 引入 `/consent.css`、`</body>` 前引入 `/consent.js`，新增页面时照此引入即可。
-- 游戏库页面（`library.html`）：首页「游戏库」标题、「查看全部游戏 →」、顶部导航与页脚的「游戏库」都会进入 `/library`；页面列出全部 10 款作品（9 款可下载 / 水银整理中），支持「全部 / 正作 / 改版·汉化」筛选与关键词搜索，封面图放在 `site/covers/`。
+- 游戏库页面（`library.html`）：首页「游戏库」标题、「查看全部游戏 →」、顶部导航与页脚的「游戏库」都会进入 `/library`；页面列出全部 15 款作品（正作 5 + 改版/汉化 10，共 16 份直链），支持「全部 / 正作 / 改版·汉化」筛选与关键词搜索，封面图放在 `site/covers/`。
 
 ## 封面图更新方式
 
-- 首页游戏库 8 张卡片、本周主打封面以及游戏库页面（library.html）的 10 张封面，全部引用 `site/covers/*.png`（不再内嵌 base64）。
+- 首页游戏库 8 张卡片、本周主打封面以及游戏库页面（library.html）的 15 张封面，全部引用 `site/covers/*.png`（不再内嵌 base64）。
 - 游戏名与封面文件对应关系：
 
 | 游戏 | 封面文件 |
@@ -103,8 +109,13 @@
 | 宝可梦：漆黑的魅影 | covers/pitchblack.png |
 | 宝可梦：圣灰（汉化版） | covers/sacred-ash.png |
 | 宝可梦：水银 | covers/silver.png |
+| 宝可梦：天空之火（汉化版） | covers/sky-fire.png |
+| 宝可梦：盖亚（汉化版） | covers/gaia.png |
+| 宝可梦：紫光（汉化版） | covers/ziguang.png |
+| 宝可梦：解放（汉化版） | covers/jiefang.png |
+| 宝可梦：釉色（汉化版） | covers/youse.png |
 
 - 更换封面只需替换同名 PNG 文件并推送；本地处理流程：把桌面「忌魔游戏网-网站文件夹/封面图片」里的游戏同名图片（PNG/JPG/WebP）用最近邻缩放为 1280×800 的 PNG，覆盖 `site/covers/` 中对应文件，再提交部署即可（首页与 /library 同步生效）。
-- 直链下载页面（`direct.html`）：首页「直链下载」标题、「查看全部直链 →」及导航/页脚的「直链下载」都会进入 `/direct`；列出 14 个 zip（游戏 10 + 模拟器 4），支持「全部 / 游戏资源 / 模拟器」筛选与关键词搜索。
+- 直链下载页面（`direct.html`）：首页「直链下载」标题、「查看全部直链 →」及导航/页脚的「直链下载」都会进入 `/direct`；列出 20 个 zip（游戏 16 + 模拟器 4），支持「全部 / 游戏资源 / 模拟器」筛选与关键词搜索。
 - 玩家社区页面（`community.html`）：首页「玩家社区」标题、「进入社区 →」、导航/页脚的「社区」进入 `/community`；展示攻略、评测、资讯三篇文章（锚点 `#guide` / `#review` / `#news`），首页社区卡片可直接跳到对应文章；页面底部有复制 QQ 群号按钮与投稿入口。
 - `site/covers/community-guide.png`、`community-review.png`、`community-news.png` 为社区文章配图（480×270）。
