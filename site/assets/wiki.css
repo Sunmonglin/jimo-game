@@ -262,3 +262,19 @@
   .g-years a{font-size:11px;padding:3px 6px}
   .bar-row{grid-template-columns:76px minmax(0,1fr) 44px}
 }
+
+
+/* ================= 真实游戏封面（统一 3:4，素材 900x1200） ================= */
+.card-cover img{aspect-ratio:3/4;object-fit:cover;object-position:center;image-rendering:auto}
+.card:hover .card-cover img{transform:scale(1.04)}
+.detail-cover{width:100%;margin:0}
+.detail-cover img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center;image-rendering:auto}
+.feat-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:0;padding:26px 24px;overflow:hidden;border-left:2px solid var(--line2);background:#0b0615;isolation:isolate}
+.feat-art::before{content:"";position:absolute;inset:-40px;background:var(--cover,#160c26) center/cover no-repeat;filter:blur(20px) saturate(1.2) brightness(.42);transform:scale(1.12);z-index:-1}
+.feat-art img{position:relative;inset:auto;display:block;height:100%;width:auto;max-width:min(80%,300px);max-height:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;image-rendering:auto;border:3px solid var(--line2);box-shadow:10px 10px 0 rgba(0,0,0,.45),0 0 44px rgba(157,78,221,.28)}
+@media (max-width:1100px){
+  .feat-art{order:-1;border-left:0;border-top:0;border-bottom:2px solid var(--line2);aspect-ratio:2/1;min-height:0;padding:20px 16px}
+}
+@media (max-width:720px){
+  .feat-art{aspect-ratio:16/10;padding:14px 12px}
+}

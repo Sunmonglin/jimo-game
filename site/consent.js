@@ -21,7 +21,7 @@
         '<p class="consent-lead">欢迎来到忌魔游戏网 · 游戏百科！进入本站前，请阅读并同意以下内容：</p>' +
         '<ul class="consent-list">' +
           '<li>本站是<strong>非商业性的游戏文化资料站（游戏百科）</strong>，与任天堂、世嘉、索尼、微软等任何游戏厂商均无隶属、合作或授权关系；站内提到的游戏名称与商标归其权利人所有。</li>' +
-          '<li>本站<strong>只提供文字条目与本站原创绘制的像素风封面</strong>，不提供、不托管、不链接任何游戏本体、ROM、模拟器或下载资源。</li>' +
+          '<li>本站<strong>只提供文字条目与游戏封面图</strong>（封面版权归原开发商 / 发行商所有，仅作介绍与评论用途），不提供、不托管、不链接任何游戏本体、ROM、模拟器或下载资源。</li>' +
           '<li>使用本站即表示你已阅读并同意<a href="/disclaimer" target="_blank" rel="noopener">《免责声明》</a>与<a href="/terms" target="_blank" rel="noopener">《用户协议》</a>，并了解<a href="/copyright" target="_blank" rel="noopener">《版权声明》</a>与<a href="/privacy" target="_blank" rel="noopener">《隐私政策》</a>。</li>' +
           '<li>如不同意上述任何内容，请选择「不同意并离开」，停止使用本站。</li>' +
         '</ul>' +
