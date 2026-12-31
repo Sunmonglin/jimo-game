@@ -1,7 +1,7 @@
 /* 入站须知：首次进入本站时弹出「免责声明与用户协议」，同意后通过 localStorage 记住 */
 (function () {
   "use strict";
-  var KEY = "jimo_consent_v1";
+  var KEY = "jimo_consent_v2";
   var accepted = false;
   try { accepted = window.localStorage.getItem(KEY) === "1"; } catch (e) {}
   if (accepted || window.__jimoConsentLoaded) return;
@@ -18,11 +18,11 @@
       '<div class="consent-box">' +
         '<div class="consent-kicker">NOTICE · 入站须知</div>' +
         '<h2 id="consentTitle">免责声明与用户协议</h2>' +
-        '<p class="consent-lead">欢迎来到忌魔游戏网！进入本站前，请阅读并同意以下内容：</p>' +
+        '<p class="consent-lead">欢迎来到忌魔游戏网 · 游戏百科！进入本站前，请阅读并同意以下内容：</p>' +
         '<ul class="consent-list">' +
-          '<li>本站是<strong>非商业性的宝可梦 GBA 爱好者站点</strong>，与任天堂、GAME FREAK、Creatures、The Pokémon Company 没有任何关联，也未获得其授权或认可。</li>' +
-          '<li>站内资源均<strong>收集于互联网或由网友投稿</strong>，仅供学习、交流与怀旧体验，请于下载后 <strong>24 小时内删除</strong>，并支持购买正版。</li>' +
-          '<li>使用本站即表示你已阅读并同意<a href="/disclaimer.html" target="_blank" rel="noopener">《免责声明》</a>与<a href="/terms.html" target="_blank" rel="noopener">《用户协议》</a>，并了解<a href="/copyright.html" target="_blank" rel="noopener">《版权投诉》</a>与<a href="/privacy.html" target="_blank" rel="noopener">《隐私政策》</a>。</li>' +
+          '<li>本站是<strong>非商业性的游戏文化资料站（游戏百科）</strong>，与任天堂、世嘉、索尼、微软等任何游戏厂商均无隶属、合作或授权关系；站内提到的游戏名称与商标归其权利人所有。</li>' +
+          '<li>本站<strong>只提供文字条目与本站原创绘制的像素风封面</strong>，不提供、不托管、不链接任何游戏本体、ROM、模拟器或下载资源。</li>' +
+          '<li>使用本站即表示你已阅读并同意<a href="/disclaimer" target="_blank" rel="noopener">《免责声明》</a>与<a href="/terms" target="_blank" rel="noopener">《用户协议》</a>，并了解<a href="/copyright" target="_blank" rel="noopener">《版权声明》</a>与<a href="/privacy" target="_blank" rel="noopener">《隐私政策》</a>。</li>' +
           '<li>如不同意上述任何内容，请选择「不同意并离开」，停止使用本站。</li>' +
         '</ul>' +
         '<div class="consent-btns">' +

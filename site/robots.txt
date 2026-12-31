@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /leave
-Disallow: /leave.html
 
 Sitemap: https://www.jimogame.cc.cd/sitemap.xml
